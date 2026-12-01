@@ -14,7 +14,7 @@ name := (core.projectRefs.head / name).value
 
 val V = new {
   val catsEffect = "3.7.1"
-  val fs2 = "3.14.0"
+  val fs2 = "3.16.0"
   val http4s = "0.23.36"
   val http4sJdkHttpClient = "0.10.0"
   val http4sTest = "0.23.36"
